@@ -1,9 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-    {% for page in config.pages %}
-    {%- if not page.exclude_from_sitemap -%}
+    {% set origin_page = page %}
+    {% for page in engine.pages.pages.values() %}
+    {%- if page != origin_page -%}
     <url>
-        <loc>{{ config.url }}{{ page.url }}</loc>
+        <loc>{{ site.urls.site_url }}{{ page.uri }}</loc>
         <lastmod>{{ page.modified.strftime('%Y-%m-%d') }}</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.8</priority>

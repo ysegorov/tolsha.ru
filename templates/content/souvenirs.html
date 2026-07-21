@@ -1,10 +1,10 @@
 {% extends "base.html" %}
 
-{% block title %}{{ config.util.title }} | {{ config.title }}{% endblock %}
+{% block title %}{{ site.extra.souvenirs.title }} | {{ site.title }}{% endblock %}
 
 {% block content %}
-{% set object = config|attr(content.code)|attr(content.slug) %}
+{% set object = site.extra[page.extra.code][page.extra.slug] %}
 {% set prefix = '' %}
-{% set text = config|attr(content.code)|attr(content.slug)|attr('text') %}
+{% set text = site.extra[page.extra.code][page.extra.slug]['text'] %}
 {% include "content/object.html" %}
 {% endblock %}

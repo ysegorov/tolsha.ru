@@ -1,3 +1,3 @@
 {% extends "content.html" %}
 
-{% block title %}{{ config|attr(content.code)|attr(content.slug)|attr('title') }} | {{ config.milk.title }} | {{ config.title }}{% endblock %}
+{% block title %}{{ site.extra[page.extra.code][page.extra.slug]['title'] }} | {{ site.extra.milk.title }} | {{ site.title }}{% endblock %}

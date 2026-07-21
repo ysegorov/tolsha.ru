@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 
-{% block title %}{{ content.title }} | {{ config.title }}{% endblock %}
+{% block title %}{{ page.title }} | {{ site.title }}{% endblock %}
 
 {% block content %}
     <h2 class="object-title">Контакты</h2>
@@ -10,9 +10,9 @@
         </div>
         <div class="contacts-image">
             <div class="master-image-wrapper">
-                <img class="master-image" src="{{ content.image }}">
+                <img class="master-image" src="{{ page.extra.image }}">
             </div>
-            <p class="address">{{ config.contacts|replace('\n', '</p><p class="address">') }}</p>
+            <p class="address">{{ site.extra.contacts|replace('\n', '</p><p class="address">')|safe }}</p>
         </div>
     </div>
 {% endblock %}

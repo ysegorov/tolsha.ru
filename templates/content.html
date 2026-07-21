@@ -1,8 +1,8 @@
 {% extends "base.html" %}
 
 {% block content %}
-{% set object = config|attr(content.code)|attr(content.slug) %}
-{% set prefix = content.code + '/' + content.slug + '/' %}
-{% set text = config|attr(content.code)|attr('text') %}
+{% set object = site.extra[page.extra.code][page.extra.slug] %}
+{% set prefix = page.extra.code + '/' + page.extra.slug + '/' %}
+{% set text = site.extra[page.extra.code]['text'] %}
 {% include "content/object.html" %}
 {% endblock %}

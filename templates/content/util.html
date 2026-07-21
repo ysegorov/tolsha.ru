@@ -1,9 +1,9 @@
 {% extends "base.html" %}
 
-{% block title %}{{ config.util.title }} | {{ config.title }}{% endblock %}
+{% block title %}{{ page.title }} | {{ site.title }}{% endblock %}
 
 {% block content %}
-{% set object = config.util %}
+{% set object = site.extra.util %}
 {% set prefix = '' %}
 {% set text = object.text %}
 {% include "content/object.html" %}

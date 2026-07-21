@@ -1,16 +1,18 @@
 {% extends "base.html" %}
 
-{% block title %}{{ content.title }} | {{ config.title }}{% endblock %}
+{% block title %}{{ page.title }} | {{ site.title }}{% endblock %}
 
 {% block content %}
-    {% set data = config|attr(content.code) %}
+    {% set data = site.extra[page.extra.code] %}
     <div class="content wide">
-        <h2 class="content-title">{{ content.title }}</h2>
+        <h2 class="content-title">{{ page.title }}</h2>
         <div class="cards">
-            {% for key, idx in content.objects %}
+            {% for object in page.extra.objects %}
+            {% set key = object.key -%}
+            {% set idx = object.idx -%}
             {% set item = data[key] %}
-            {% set img = item.images[idx] if content.code == 'souvenirs' else content.code + '/' + key + '/' + item.images[idx] %}
-            <a class="card" href="/{{ content.code }}/{{ key }}/">
+            {% set img = item.images[idx] if page.extra.code == 'souvenirs' else page.extra.code + '/' + key + '/' + item.images[idx] %}
+            <a class="card" href="/{{ page.extra.code }}/{{ key }}/">
                 <div class="card-image text-offscreen" style="background-image: url(/img/medium/{{ img }})">{{ item.title }}</div>
             </a>
             {% endfor %}

@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 
-{% block title %}{{ config.title }}{% endblock %}
+{% block title %}{{ site.title }}{% endblock %}
 
 {% block body %}
 <div class="container">
@@ -8,8 +8,8 @@
     {% include "header.html" %}
     <div class="carousel js-carousel">
         <ul class="carousel-list js-carousel-list">
-            {% for image, title, url in config.carousel %}
-            <li class="carousel-list-item js-carousel-item {% if loop.first %}current{% endif %}" style="background-image:url({{ image }})" title="{{ title }}"><a class="carousel-list-item-link" href="{{ url }}">&nbsp;</a></li>
+            {% for item in site.extra.carousel %}
+            <li class="carousel-list-item js-carousel-item {% if loop.first %}current{% endif %}" style="background-image:url({{ item.img }})" title="{{ item.title }}"><a class="carousel-list-item-link" href="{{ item.url }}">&nbsp;</a></li>
             {% endfor %}
         </ul>
         <div class="carousel-prev js-carousel-prev"><span class="carousel-nav-symbol">❮</span></div>

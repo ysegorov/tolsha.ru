@@ -5,11 +5,11 @@
         {% if text.part1 %}<p class="object-text">{{ text.part1 }}</p>{% endif %}
         {% if text.part2 %}
         <h4 class="object-text-title">Технология</h4>
-        <p class="object-text">{{ text.part2|replace('//', '</p><p class="object-text">') }}</p>
+        <p class="object-text">{{ text.part2|replace('//', '</p><p class="object-text">')|safe }}</p>
         {% endif %}
         {% if not object.skip_text_part3 and text.part3 %}
         <h4 class="object-text-title">Рекомендации по уходу</h4>
-        <p class="object-text">{{ text.part3|replace('//', '</p><p class="object-text">') }}</p>
+        <p class="object-text">{{ text.part3|replace('//', '</p><p class="object-text">')|safe }}</p>
         {% endif %}
         {% if text.parts %}
         {% for part in text.parts %}
