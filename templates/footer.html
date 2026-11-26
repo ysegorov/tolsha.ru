@@ -7,7 +7,9 @@
         <div class="footer-info-contacts">
             <h4 class="footer-info-header">Контакты</h4>
             <p>{{ site.extra.contacts.replace('\n', '</p><p>')|safe }}</p>
+            {% if site.extra.photograph %}
             <p class="photographer-info"><em>Фотограф</em>: {{ site.extra.photograph|safe }}</p>
+            {% endif %}
         </div>
     </div>
     {% endif %}

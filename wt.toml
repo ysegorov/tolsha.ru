@@ -21,11 +21,10 @@ about = """
 Все работы выполнены вручную.
 """
 contacts = """
-<img src="/img/phone.png" width="24" height="24" class="phone" alt="phone" title="phone">+7 985 300 16 08</a> Игорь, Наталья
 <img src="/img/email.png" width="24" height="24" class="email" alt="email" title="email">&nbsp;&nbsp;<a href="mailto:info@tolsha.ru">info@tolsha.ru</a>
 301049 д.Толша, Ясногорский район, Тульская область
 """
-photograph = """Александра Крутько <a href="tel:+79031512962)">+7 903 151 29 62</a>"""
+photograph = ""
 
 carousel = [
     { img = '/img/large/wip/img_8595.jpg', title = 'Утильный обжиг', url = '/util/'},
@@ -34,7 +33,6 @@ carousel = [
     { img = '/img/large/shuteyny_shtof/img_8683.jpg', title = 'Сувениры', url = '/souvenirs/'},
     { img = '/img/large/master/img_9366-2.jpg', title = 'Игорь Егоров', url = '/contacts/'},
 ]
-ga_code = "UA-91957707-1"
 
 [wt.templates]
 templates_folder = "templates/"
