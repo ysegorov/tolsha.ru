@@ -22,7 +22,6 @@ about = """
 """
 contacts = """
 <img src="/img/email.png" width="24" height="24" class="email" alt="email" title="email">&nbsp;&nbsp;<a href="mailto:info@tolsha.ru">info@tolsha.ru</a>
-301049 д.Толша, Ясногорский район, Тульская область
 """
 photograph = ""
 
